@@ -34,12 +34,10 @@ I am a first-year PhD candidate at the HKUST NLP Group, supervised by Professor 
 
 The following publications are also listed on my [Publications page](/publications/).
 
-<ul>
 {% include base_path %}
 {% for post in site.publications reversed %}
   {% include archive-single.html %}
 {% endfor %}
-</ul>
 
 ## Skills
 
